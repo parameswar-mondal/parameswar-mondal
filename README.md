@@ -1,44 +1,94 @@
-### Hi there, I'm Param 👋
+# Hi there, I'm Parameswar Mondal 👋
 
-## I'm a Son, Husband and Senior Software Engineer!!
+**Senior Backend Engineer | Cloud-Native Architect | Distributed Systems & Agentic Workflows**
 
-- 🔭 I’m currently working on Health Care Project as a Azure Developer using Nodejs
-- 🌱 I’m currently learning Azure DevOps
-- 💬 Ask me about anything 🤣
-- 🥅 2023 Goals: Complete certification on Developing Solutions for Microsoft Azure (AZ-204)
-- ⚡ Fun fact: I love to ride bike, play cricket and travelling
+📍 Murshidabad, West Bengal, India  
+📧 [param23.03@gmail.com](mailto:param23.03@gmail.com)
 
-### Connect with me:
+---
 
-[<img align="left" alt="parameswar-mondal-80010a63 | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="parameswar123 | Facebook" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/facebook.svg" />][facebook]
-[<img align="left" alt="parameswar_mondal | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+### 🚀 About Me
 
-<br />
+I am a Senior Backend Engineer with **9+ years of experience** specializing in backend application development, product engineering, and cloud-native distributed systems. My expertise spans building resilient microservices, serverless architectures, cloud automation, and fine-grained authorization (**RBAC with OpenFGA**). Currently, I am focused on building scalable backend capabilities and **agentic workflows using MCP (Model Context Protocol) servers** for enterprise data warehouse products.
 
-### Languages and Tools:
+- 🔭 **Currently working at:** HCL Software as a *Senior Software Engineer III*
+- 🌱 **Focus Areas:** Distributed Microservices, Multi-Cloud Orchestration (AWS, Azure, GCP), OpenFGA Authorization, & Agentic AI Workflows (MCP)
+- 💬 **Ask me about:** Node.js, TypeScript, NestJS, Kubernetes, Terraform, AWS CDK, and Cloud Security/Compliance (HIPAA/HITRUST)
+- 🌐 **Languages:** English, Bengali, Hindi
 
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="jQuery" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/jquery.svg" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="GraphQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/graphql/graphql.png" />
-<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Angular" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/angular.svg" />
-<img align="left" alt="php" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/php.svg" />
-<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />
-<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />
-<img align="left" alt="Azure" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/microsoftazure.svg" />
-<img align="left" alt="AzureFunctions" width="26px" src="https://cdn.jsdelivr.net/npm/simple-icons@3.13.0/icons/azurefunctions.svg" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="Sass" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
+---
 
-<br />
-<br />
+### 🛠️ Technical Skills
+
+#### **Backend & Architecture**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Serverless](https://img.shields.io/badge/Serverless-FD5750?style=for-the-badge&logo=serverless&logoColor=white)
+![OpenAPI](https://img.shields.io/badge/REST%20%2F%20OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+
+#### **Languages**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+
+#### **Cloud Platforms**
+- **AWS:** Lambda, Step Functions, S3, SNS, SQS, Athena, Glue, CloudWatch, EC2, ECS, EBS, DynamoDB, EKS
+- **Microsoft Azure:** Function Apps, Web Apps, VMs, Storage, Azure Monitor, Log Analytics, Key Vault, VNet, NSG, AKS
+- **Google Cloud:** GKE
+
+#### **DevOps, Infrastructure & Service Mesh**
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![AWS CDK](https://img.shields.io/badge/AWS_CDK-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+
+#### **Databases, Messaging & Security**
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![OpenFGA](https://img.shields.io/badge/OpenFGA_%2F_RBAC-1A1A1A?style=for-the-badge&logo=auth0&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Servers-4A154B?style=for-the-badge&logo=openai&logoColor=white)
+
+---
+
+### 💼 Highlighted Projects & Experience
+
+#### **Actian | Enterprise Data Warehouse** *(HCL Software)*
+*Tech Stack: Node.js, Express.js, NestJS, TypeScript, Python, Kubernetes, Helm, AWS, GCP, Azure, Terraform, Istio, OpenFGA, MCP*
+- Architected and developed scalable microservices for distributed, cloud-native data warehouse architectures.
+- Built **agentic workflows using MCP servers** to power intelligent data warehouse interactions.
+- Implemented fine-grained **Role-Based Access Control (RBAC) using OpenFGA** for conditional feature access.
+- Automated multi-cloud Kubernetes deployments and orchestration using Helm across **AWS EKS, GCP GKE, and Azure AKS**, secured via **Istio service mesh** and Envoy filters.
+
+#### **Cloudticity Oxygen | HIPAA/HITRUST Managed Cloud Solutions** *(Fission Labs)*
+*Tech Stack: Node.js, Express.js, TypeScript, AWS (Lambda, Step Functions), Azure, Terraform, AWS CDK*
+- Engineered cloud compliance and security automation platforms adhering to **HIPAA/HITRUST** standards.
+- Automated Azure VM patching, backup systems, monitoring, and alerting workflows.
+- Built serverless microservices using **AWS Lambda & Step Functions** and authored Infrastructure-as-Code using **Terraform** and **AWS CDK** (TypeScript/JavaScript).
+
+#### **Data Ingestion, Secondary Sales & POS Platforms** *(newAmps Technologies & Webqueue Technologies)*
+*Tech Stack: React.js, Redux.js, Node.js, Express.js, MySQL*
+- Built end-to-end data ingestion pipelines, governance modules, and interactive data visualization dashboards (**nEXBox**).
+- Developed full-stack secondary sales management web applications and a complete Point-of-Sale (POS) billing and reporting system from scratch.
+
+---
+
+### 🎓 Education & Certifications
+
+- **Master of Computer Application (MCA)** — Computer Science & Engineering  
+  *University of Kalyani* (DGPA: 8.33)
+- **Certifications & Recognition:**
+  - [Cutshort Certified Node.js — Advanced](https://cutshort.io/certificate/69023)
+  - [Advanced Proficiency in JavaScript](https://cutshort.io/certificate/69807)
+  - *Certificate of Appreciation* — newAmps Technologies LLP
+
 
 ---
 
@@ -50,7 +100,6 @@
 - [ChartBuilder](https://www.npmjs.com/package/angular-chart-builder)
 <!-- npm Library:END -->
 
-<br />
 
 ---
 
@@ -64,6 +113,16 @@
 
 ➡️ [more blog posts...](https://parameswar-mondal.blogspot.com/)
 
+
+---
+
+### 📫 Connect With Me
+
+[![Email](https://img.shields.io/badge/Email-param23.03%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:param23.03@gmail.com)
 [facebook]: https://www.facebook.com/parameswar123
 [instagram]: https://instagram.com/parameswar_mondal
 [linkedin]: https://www.linkedin.com/in/parameswar-mondal/
+
+<!-- Uncomment and add your links below! -->
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile) -->
+<!-- [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username) -->
