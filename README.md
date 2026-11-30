@@ -120,10 +120,5 @@ I am a Senior Backend Engineer with **9+ years of experience** specializing in b
 ### 📫 Connect With Me
 
 [![Email](https://img.shields.io/badge/Email-param23.03%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:param23.03@gmail.com)
-[![facebook](https://img.shields.io/badge/Facebook-Parameswar Mondal-D14836?style=for-the-badge&logo=facebook&logoColor=white)] (https://www.facebook.com/parameswar123)
-[![instagram](https://img.shields.io/badge/Instagram-Parameswar Mondal-D14836?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/parameswar_mondal)
-[![linkedin](https://img.shields.io/badge/LinkedIn-Parameswar Mondal-D14836?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parameswar-mondal/)
-
-<!-- Uncomment and add your links below! -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile) -->
-<!-- [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-username) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/parameswar-mondal/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/parameswar-mondal)
