@@ -87,6 +87,7 @@ I am a Senior Backend Engineer with **9+ years of experience** specializing in b
 - **Certifications & Recognition:**
   - [Cutshort Certified Node.js — Advanced](https://cutshort.io/certificate/69023)
   - [Advanced Proficiency in JavaScript](https://cutshort.io/certificate/69807)
+  - [Working with Containers: Introduction to Kubernetes](https://skillsoft.digitalbadges.skillsoft.com/5f7476d5-3c75-49c8-88ab-b8cb4cdba41c#acc.s9l47U5C)
   - *Certificate of Appreciation* — newAmps Technologies LLP
 
 
